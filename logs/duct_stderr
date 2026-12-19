@@ -1,0 +1,73 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:39:17,888 [    INFO] Validating 40 files
+2026-12-19 12:39:28,726 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:28,838 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:29,097 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:29,593 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:29,684 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:29,719 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:29,814 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:30,269 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:55,779 [    INFO] [1/40] sub-Rat08/sub-Rat08_ses-Rat08-20130722_ecephys+image.nwb: OK
+2026-12-19 12:40:13,977 [    INFO] [2/40] sub-Rat08/sub-Rat08_ses-Rat08-20130708_ecephys+image.nwb: OK
+2026-12-19 12:40:14,610 [    INFO] [3/40] sub-Rat08/sub-Rat08_ses-Rat08-20130715_ecephys+image.nwb: OK
+2026-12-19 12:40:18,648 [    INFO] [4/40] sub-Rat08/sub-Rat08_ses-Rat08-20130710_ecephys+image.nwb: OK
+2026-12-19 12:40:20,503 [    INFO] [5/40] sub-Rat08/sub-Rat08_ses-Rat08-20130720_ecephys+image.nwb: OK
+2026-12-19 12:40:20,906 [    INFO] [6/40] sub-Rat08/sub-Rat08_ses-Rat08-20130709_ecephys+image.nwb: OK
+2026-12-19 12:40:22,193 [    INFO] [7/40] sub-Rat08/sub-Rat08_ses-Rat08-20130719_ecephys+image.nwb: OK
+2026-12-19 12:40:22,300 [    INFO] [8/40] sub-Rat08/sub-Rat08_ses-Rat08-20130718_ecephys+image.nwb: OK
+2026-12-19 12:40:28,077 [    INFO] [9/40] sub-Rat08/sub-Rat08_ses-Rat08-20130713_ecephys+image.nwb: 1 issue
+2026-12-19 12:40:48,020 [    INFO] [10/40] sub-Rat08/sub-Rat08_ses-Rat08-20130712_ecephys+image.nwb: OK
+2026-12-19 12:40:48,020 [    INFO] [11/40] sub-Rat08/sub-Rat08_ses-Rat08-20130717_ecephys+image.nwb: OK
+2026-12-19 12:40:51,841 [    INFO] [12/40] sub-Rat08/sub-Rat08_ses-Rat08-20130711_ecephys+image.nwb: OK
+2026-12-19 12:40:53,147 [    INFO] [13/40] sub-Rat08/sub-Rat08_ses-Rat08-20130716_ecephys+image.nwb: OK
+2026-12-19 12:41:51,600 [    INFO] [14/40] sub-Rat11/sub-Rat11_ses-Rat11-20150403_ecephys+image.nwb: 4 issues
+2026-12-19 12:42:16,527 [    INFO] [15/40] sub-Rat11/sub-Rat11_ses-Rat11-20150325_ecephys+image.nwb: 5 issues
+2026-12-19 12:42:42,622 [    INFO] [16/40] sub-Rat11/sub-Rat11_ses-Rat11-20150401_ecephys+image.nwb: 5 issues
+2026-12-19 12:42:52,028 [    INFO] [17/40] sub-Rat11/sub-Rat11_ses-Rat11-20150326_ecephys+image.nwb: 5 issues
+2026-12-19 12:43:06,290 [    INFO] [18/40] sub-Rat11/sub-Rat11_ses-Rat11-20150313_ecephys+image.nwb: 5 issues
+2026-12-19 12:43:14,082 [    INFO] [19/40] sub-Rat09/sub-Rat09_ses-Rat09-20140407_ecephys+image.nwb: OK
+2026-12-19 12:43:16,907 [    INFO] [20/40] sub-Rat09/sub-Rat09_ses-Rat09-20140328_ecephys+image.nwb: OK
+2026-12-19 12:43:21,408 [    INFO] [21/40] sub-Rat09/sub-Rat09_ses-Rat09-20140325_ecephys+image.nwb: OK
+2026-12-19 12:43:23,213 [    INFO] [22/40] sub-Rat11/sub-Rat11_ses-Rat11-20150316_ecephys+image.nwb: 5 issues
+2026-12-19 12:43:35,184 [    INFO] [23/40] sub-Rat11/sub-Rat11_ses-Rat11-20150331_ecephys+image.nwb: 5 issues
+2026-12-19 12:43:39,147 [    INFO] [24/40] sub-Rat11/sub-Rat11_ses-Rat11-20150315_ecephys+image.nwb: 5 issues
+2026-12-19 12:43:47,482 [    INFO] [25/40] sub-Rat09/sub-Rat09_ses-Rat09-20140402_ecephys+image.nwb: OK
+2026-12-19 12:43:50,301 [    INFO] [26/40] sub-Rat09/sub-Rat09_ses-Rat09-20140329_ecephys+image.nwb: OK
+2026-12-19 12:43:55,031 [    INFO] [27/40] sub-Rat09/sub-Rat09_ses-Rat09-20140326_ecephys+image.nwb: OK
+2026-12-19 12:43:55,279 [    INFO] [28/40] sub-Rat09/sub-Rat09_ses-Rat09-20140324_ecephys+image.nwb: 1 issue
+2026-12-19 12:44:02,658 [    INFO] [29/40] sub-Rat11/sub-Rat11_ses-Rat11-20150327_ecephys+image.nwb: 5 issues
+2026-12-19 12:44:10,670 [    INFO] [30/40] sub-Rat09/sub-Rat09_ses-Rat09-20140404_ecephys+image.nwb: OK
+2026-12-19 12:45:01,297 [    INFO] [31/40] sub-Rat11/sub-Rat11_ses-Rat11-20150328_ecephys+image.nwb: 5 issues
+2026-12-19 12:45:08,345 [    INFO] [32/40] sub-Rat10/sub-Rat10_ses-Rat10-20140704_ecephys+image.nwb: OK
+2026-12-19 12:45:11,692 [    INFO] [33/40] sub-Rat10/sub-Rat10_ses-Rat10-20140701_ecephys+image.nwb: OK
+2026-12-19 12:45:11,849 [    INFO] [34/40] sub-Rat10/sub-Rat10_ses-Rat10-20140705_ecephys+image.nwb: OK
+2026-12-19 12:45:12,192 [    INFO] [35/40] sub-Rat09/sub-Rat09_ses-Rat09-20140403_ecephys+image.nwb: OK
+2026-12-19 12:45:12,192 [    INFO] [36/40] sub-Rat10/sub-Rat10_ses-Rat10-20140708_ecephys+image.nwb: OK
+2026-12-19 12:45:14,485 [    INFO] [37/40] sub-Rat10/sub-Rat10_ses-Rat10-20140702_ecephys+image.nwb: OK
+2026-12-19 12:45:14,690 [    INFO] [38/40] sub-Rat09/sub-Rat09_ses-Rat09-20140405_ecephys+image.nwb: OK
+2026-12-19 12:45:15,681 [    INFO] [39/40] sub-Rat10/sub-Rat10_ses-Rat10-20140626_ecephys+image.nwb: OK
+2026-12-19 12:45:22,090 [    INFO] [40/40] sub-Rat10/sub-Rat10_ses-Rat10-20140624_ecephys+image.nwb: OK
+2026-12-19 12:45:23,504 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 91
+By severity:
+  ERROR: 40
+  WARNING: 11
+  INFO: 40
+By validator:
+  nwbinspector: 51
+  dandi: 40
+By standard:
+  N/A: 51
+  DANDI-LAYOUT: 40
+2026-12-19 12:45:23,504 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.39.16Z-3871.log
+2026-12-19 12:45:24,047 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.45.24Z-14677.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
