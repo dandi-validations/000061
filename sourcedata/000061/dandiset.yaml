@@ -1,0 +1,170 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0003881
+  name: CA1 field of hippocampus
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0002887
+  name: basal amygdaloid nucleus
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0002421
+  name: hippocampal formation
+  schemaKey: Anatomy
+access:
+- contactPoint:
+    email: petersen.peter@gmail.com
+    schemaKey: ContactPoint
+  schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  - name: behavioral approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
+  - name: signal filtering technique
+    schemaKey: MeasurementTechniqueType
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 1606996520749
+  numberOfFiles: 39
+  numberOfSubjects: 4
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10116
+    name: Brown rat
+    schemaKey: SpeciesType
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10116
+    name: Rattus norvegicus - Norway rat
+    schemaKey: SpeciesType
+  variableMeasured:
+  - Units
+  - ElectricalSeries
+  - LFP
+  - ProcessingModule
+  - ElectrodeGroup
+  - SpatialSeries
+  - Position
+citation: Girardeau, Gabrielle; Inema, Ingrid; Buzsáki, György (2026) Reactivations
+  of emotional memory in the hippocampus–amygdala system during sleep (Version draft)
+  [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000061/draft
+contributor:
+- affiliation:
+  - identifier: https://ror.org/005dvqh91
+    name: New York University Langone Medical Center
+    schemaKey: Affiliation
+  - identifier: https://ror.org/0190ak572
+    name: New York University
+    schemaKey: Affiliation
+  email: gabrielle.girardeau@inserm.fr
+  identifier: 0000-0002-5265-9697
+  includeInCitation: true
+  name: Girardeau, Gabrielle
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/0190ak572
+    name: New York University
+    schemaKey: Affiliation
+  includeInCitation: true
+  name: Inema, Ingrid
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/005dvqh91
+    name: New York University Langone Medical Center
+    schemaKey: Affiliation
+  - identifier: https://ror.org/0190ak572
+    name: New York University
+    schemaKey: Affiliation
+  identifier: 0000-0002-3100-4800
+  includeInCitation: true
+  name: Buzsáki, György
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0002-0829-4790
+  includeInCitation: false
+  name: Baker, Cody
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+- awardNumber: R01 MH054676, R01 NS034994, R01 NS074015
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: false
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/021nxhr62
+  includeInCitation: false
+  name: National Science Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2021-03-17T17:56:38.739000+00:00'
+description: The consolidation of context-dependent emotional memory requires communication
+  between the hippocampus and the basolateral amygdala (BLA), but the mechanisms of
+  this process are unknown. We recorded neuronal ensembles in the hippocampus and
+  BLA while rats learned the location of an aversive air puff on a linear track, as
+  well as during sleep before and after training. We found coordinated reactivations
+  between the hippocampus and the BLA during non-REM sleep following training. These
+  reactivations peaked during hippocampal sharp wave–ripples (SPW-Rs) and involved
+  a subgroup of BLA cells positively modulated during hippocampal SPW-Rs. Notably,
+  reactivation was stronger for the hippocampus–BLA correlation patterns representing
+  the run direction that involved the air puff than for the 'safe' direction. These
+  findings suggest that consolidation of contextual emotional memory occurs during
+  ripple-reactivation of hippocampus–amygdala circuits.
+ethicsApproval:
+- identifier: Institutional Animal Care and Use Committee of New York University Medical
+    Center
+  schemaKey: EthicsApproval
+id: DANDI:000061/draft
+identifier: DANDI:000061
+keywords:
+- emotional memory
+- basolateral amygdala
+- hippocampus
+- sharp wave-ripples
+- memory consolidation
+- non-REM sleep
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000061/versions/draft/assets/
+name: Reactivations of emotional memory in the hippocampus–amygdala system during
+  sleep
+relatedResource:
+- identifier: https://doi.org/10.1038/nn.4637
+  name: Reactivations of emotional memory in the hippocampus–amygdala system during
+    sleep
+  relation: dcite:IsDescribedBy
+  repository: Nature Neuroscience
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://www.nature.com/articles/nn.4637
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.7.0
+url: https://dandiarchive.org/dandiset/000061/draft
+version: draft
+wasGeneratedBy: []
